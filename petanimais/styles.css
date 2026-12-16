@@ -8,7 +8,7 @@
   --nevoa: #F0FAF6;       /* fundo: branco esverdeado */
   --papel: #FFFFFF;       /* cards */
   --tinta: #12302B;       /* texto e faixa escura: verde quase preto */
-  --vitrine: #06755F;     /* verde escuro, hover dos botões */
+  --vitrine: #07755F;     /* verde escuro, hover dos botões */
   --roxo: #0AA88E;        /* verde da logo: botões, etiquetas, menu (o nome da variável vem do modelo) */
   --ouro: #D97E36;        /* pêssego das listras da logo, nos destaques */
   --grafite: #4F6660;     /* texto secundário */
@@ -799,7 +799,7 @@ em { font-weight: 700; font-size: 1.3em; color: var(--ouro); line-height: .8; }
 .galeria figcaption { font-weight: 800; color: var(--ouro); }
 
 /* contato no verde da logo, com a patinha em marca d’água */
-.contato-card { background: linear-gradient(120deg, #12C39C 0%, #0AA88E 45%, #06755F 100%); }
+.contato-card { background: linear-gradient(120deg, #12C39C 0%, #0AA88E 45%, #07755F 100%); }
 .contato-card::after { opacity: .08; }
 .contato-info a:hover { color: #FFD9B0; }
 
@@ -818,7 +818,7 @@ em { font-weight: 700; font-size: 1.3em; color: var(--ouro); line-height: .8; }
 }
 
 /* nome da loja no verde-água escuro da logo */
-.logo-bichos b { color: #06755F; }
+.logo-bichos b { color: #07755F; }
 .carteirinha header img { border-radius: 50%; }
 
 /* PetAnimais: a logo é larga (foto de perfil do Instagram, recortada na faixa do nome) */

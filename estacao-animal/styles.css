@@ -8,9 +8,9 @@
   --nevoa: #FAF6EC;       /* fundo: branco esverdeado */
   --papel: #FFFFFF;       /* cards */
   --tinta: #23302E;       /* texto e faixa escura: verde quase preto */
-  --vitrine: #5B7C2A;     /* verde escuro, hover dos botões */
-  --roxo: #5B7C2A;        /* verde da logo: botões, etiquetas, menu (o nome da variável vem do modelo) */
-  --ouro: #D97E36;        /* rosa da logo, nos destaques */
+  --vitrine: #B45F12;     /* verde escuro, hover dos botões */
+  --roxo: #B45F12;        /* verde da logo: botões, etiquetas, menu (o nome da variável vem do modelo) */
+  --ouro: #1299A8;        /* rosa da logo, nos destaques */
   --grafite: #5E6B66;     /* texto secundário */
   --linha: rgba(35, 48, 46, .12);
 
@@ -644,7 +644,7 @@ section h2 { font-size: clamp(40px, 5vw, 72px); line-height: .98; }
    PET — detalhes do modelo para clínicas e pet shops
    ========================================================= */
 :root {
-  --pata: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='%235B7C2A'%3E%3Cpath d='M32 34c-9 0-17 8-17 15 0 6 6 8 10 6 3-1 5-2 7-2s4 1 7 2c4 2 10 0 10-6 0-7-8-15-17-15z'/%3E%3Cellipse cx='13' cy='29' rx='6' ry='8' transform='rotate(-20 13 29)'/%3E%3Cellipse cx='24' cy='16' rx='6' ry='8.5' transform='rotate(-8 24 16)'/%3E%3Cellipse cx='40' cy='16' rx='6' ry='8.5' transform='rotate(8 40 16)'/%3E%3Cellipse cx='51' cy='29' rx='6' ry='8' transform='rotate(20 51 29)'/%3E%3C/svg%3E");
+  --pata: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='%23E67E22'%3E%3Cpath d='M32 34c-9 0-17 8-17 15 0 6 6 8 10 6 3-1 5-2 7-2s4 1 7 2c4 2 10 0 10-6 0-7-8-15-17-15z'/%3E%3Cellipse cx='13' cy='29' rx='6' ry='8' transform='rotate(-20 13 29)'/%3E%3Cellipse cx='24' cy='16' rx='6' ry='8.5' transform='rotate(-8 24 16)'/%3E%3Cellipse cx='40' cy='16' rx='6' ry='8.5' transform='rotate(8 40 16)'/%3E%3Cellipse cx='51' cy='29' rx='6' ry='8' transform='rotate(20 51 29)'/%3E%3C/svg%3E");
   --pata-branca: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='white'%3E%3Cpath d='M32 34c-9 0-17 8-17 15 0 6 6 8 10 6 3-1 5-2 7-2s4 1 7 2c4 2 10 0 10-6 0-7-8-15-17-15z'/%3E%3Cellipse cx='13' cy='29' rx='6' ry='8' transform='rotate(-20 13 29)'/%3E%3Cellipse cx='24' cy='16' rx='6' ry='8.5' transform='rotate(-8 24 16)'/%3E%3Cellipse cx='40' cy='16' rx='6' ry='8.5' transform='rotate(8 40 16)'/%3E%3Cellipse cx='51' cy='29' rx='6' ry='8' transform='rotate(20 51 29)'/%3E%3C/svg%3E");
 }
 
@@ -756,7 +756,7 @@ em { font-weight: 700; font-size: 1.3em; color: var(--ouro); line-height: .8; }
   position: relative;
   background: #fff; border-radius: var(--raio-g);
   padding: clamp(26px, 3.4vw, 48px);
-  border: 2px dashed rgba(91, 124, 42, .25);
+  border: 2px dashed rgba(230, 126, 34, .25);
   box-shadow: 0 30px 60px -40px rgba(35, 48, 46, .4);
 }
 .carteirinha header {
@@ -775,7 +775,7 @@ em { font-weight: 700; font-size: 1.3em; color: var(--ouro); line-height: .8; }
 .vacinas { list-style: none; margin: 0 0 22px; padding: 0; }
 .vacinas li {
   display: grid; grid-template-columns: 1.05fr .9fr 1.3fr; gap: 12px; align-items: center;
-  padding: 13px 0; border-bottom: 1px dashed rgba(91, 124, 42, .22);
+  padding: 13px 0; border-bottom: 1px dashed rgba(230, 126, 34, .22);
 }
 .vacinas b { font-family: var(--f-titulo); font-size: 19px; font-weight: 600; }
 .vacinas span {
@@ -799,7 +799,7 @@ em { font-weight: 700; font-size: 1.3em; color: var(--ouro); line-height: .8; }
 .galeria figcaption { font-weight: 800; color: var(--ouro); }
 
 /* contato no verde da logo, com a patinha em marca d’água */
-.contato-card { background: linear-gradient(120deg, #5B7C2A 0%, #5B7C2A 55%, #D97E36 135%); }
+.contato-card { background: linear-gradient(120deg, #B45F12 0%, #B45F12 55%, #1299A8 135%); }
 .contato-card::after { opacity: .08; }
 .contato-info a:hover { color: #A5E6E1; }
 
@@ -818,7 +818,7 @@ em { font-weight: 700; font-size: 1.3em; color: var(--ouro); line-height: .8; }
 }
 
 /* nome da clínica no verde-água escuro da logo */
-.logo-bichos b { color: #5B7C2A; }
+.logo-bichos b { color: #B45F12; }
 .carteirinha header img { border-radius: 50%; }
 
 /* modelo: a logo é quadrada, sobre fundo branco */

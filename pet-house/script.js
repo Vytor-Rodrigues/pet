@@ -7,15 +7,15 @@ const LOJA = {
 };
 const AREAS = {"clinica": "Clínica", "especialidades": "Especialidades", "cirurgia": "Exames e cirurgias", "estetica": "Banho e tosa"};
 const SERVICOS = [
-  { id: "consulta", nome: "Consultas", area: "clinica", destaque: true, desc: "Avaliação clínica completa de cães e gatos, com tudo explicado para o tutor.", img: "https://images.pexels.com/photos/6235650/pexels-photo-6235650.jpeg", alt: "Atendimento veterinário a um pet" },
-  { id: "vacinas", nome: "Vacinas", area: "clinica", destaque: true, desc: "Vacinas para cães e gatos, com a carteirinha sempre em dia.", img: "https://images.pexels.com/photos/7470754/pexels-photo-7470754.jpeg", alt: "Atendimento veterinário a um pet" },
-  { id: "exames", nome: "Exames", area: "cirurgia", destaque: true, desc: "Exames para um diagnóstico preciso e um tratamento certeiro.", img: "https://images.pexels.com/photos/7469235/pexels-photo-7469235.jpeg", alt: "Atendimento veterinário a um pet" },
-  { id: "cirurgias", nome: "Cirurgias", area: "cirurgia", desc: "Procedimentos cirúrgicos com acompanhamento da equipe.", img: "https://images.pexels.com/photos/28644631/pexels-photo-28644631.jpeg", alt: "Atendimento veterinário a um pet" },
-  { id: "especialidades", nome: "Especialidades", area: "especialidades", desc: "Atendimento especializado para cuidar da saúde do seu pet.", img: "https://images.pexels.com/photos/7469233/pexels-photo-7469233.jpeg", alt: "Atendimento veterinário a um pet" },
-  { id: "banho-tosa", nome: "Banho e tosa", area: "estetica", desc: "Banho caprichado e tosa para cães e gatos.", img: "https://images.pexels.com/photos/16544122/pexels-photo-16544122.jpeg", alt: "Banho e tosa de um pet" },
-  { id: "checkup", nome: "Check-up preventivo", area: "especialidades", desc: "Avaliação preventiva para acompanhar a saúde do seu pet de perto.", img: "https://images.pexels.com/photos/7470633/pexels-photo-7470633.jpeg", alt: "Atendimento veterinário a um pet" },
-  { id: "gatos", nome: "Atendimento felino", area: "clinica", desc: "Cuidado calmo e cuidadoso com os gatos.", img: "https://images.pexels.com/photos/13084918/pexels-photo-13084918.jpeg", alt: "Gato olhando para a câmera" },
-  { id: "antipulgas", nome: "Antipulgas e vermífugo", area: "clinica", desc: "Proteção contra pulgas, carrapatos e vermes o ano todo.", img: "https://images.pexels.com/photos/6816861/pexels-photo-6816861.jpeg", alt: "Atendimento veterinário a um pet" }
+  { id: "consulta", nome: "Consultas", area: "clinica", destaque: true, desc: "Avaliação clínica completa de cães e gatos, com tudo explicado para o tutor.", img: "https://images.pexels.com/photos/6234616/pexels-photo-6234616.jpeg", alt: "Atendimento veterinário a um pet" },
+  { id: "vacinas", nome: "Vacinas", area: "clinica", destaque: true, desc: "Vacinas para cães e gatos, com a carteirinha sempre em dia.", img: "https://images.pexels.com/photos/6234633/pexels-photo-6234633.jpeg", alt: "Atendimento veterinário a um pet" },
+  { id: "exames", nome: "Exames", area: "cirurgia", destaque: true, desc: "Exames para um diagnóstico preciso e um tratamento certeiro.", img: "https://images.pexels.com/photos/6235236/pexels-photo-6235236.jpeg", alt: "Atendimento veterinário a um pet" },
+  { id: "cirurgias", nome: "Cirurgias", area: "cirurgia", desc: "Procedimentos cirúrgicos com acompanhamento da equipe.", img: "https://images.pexels.com/photos/7469233/pexels-photo-7469233.jpeg", alt: "Atendimento veterinário a um pet" },
+  { id: "especialidades", nome: "Especialidades", area: "especialidades", desc: "Atendimento especializado para cuidar da saúde do seu pet.", img: "https://images.pexels.com/photos/7469235/pexels-photo-7469235.jpeg", alt: "Atendimento veterinário a um pet" },
+  { id: "banho-tosa", nome: "Banho e tosa", area: "estetica", desc: "Banho caprichado e tosa para cães e gatos.", img: "https://images.pexels.com/photos/6816860/pexels-photo-6816860.jpeg", alt: "Banho e tosa de um pet" },
+  { id: "checkup", nome: "Check-up preventivo", area: "especialidades", desc: "Avaliação preventiva para acompanhar a saúde do seu pet de perto.", img: "https://images.pexels.com/photos/12661459/pexels-photo-12661459.jpeg", alt: "Atendimento veterinário a um pet" },
+  { id: "gatos", nome: "Atendimento felino", area: "clinica", desc: "Cuidado calmo e cuidadoso com os gatos.", img: "https://images.pexels.com/photos/21302492/pexels-photo-21302492.jpeg", alt: "Gato olhando para a câmera" },
+  { id: "antipulgas", nome: "Antipulgas e vermífugo", area: "clinica", desc: "Proteção contra pulgas, carrapatos e vermes o ano todo.", img: "https://images.pexels.com/photos/9634999/pexels-photo-9634999.jpeg", alt: "Atendimento veterinário a um pet" }
 ];
 const temWhats = Boolean(LOJA.whatsapp);
 const linkContato = (msg) => temWhats
