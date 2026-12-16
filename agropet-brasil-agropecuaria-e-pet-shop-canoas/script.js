@@ -7,15 +7,15 @@ const LOJA = {
 };
 const AREAS = {"loja": "Loja", "estetica": "Banho e tosa", "clinica": "Saúde animal", "entrega": "Entrega"};
 const SERVICOS = [
-  { id: "racoes", nome: "Rações", area: "loja", destaque: true, desc: "Rações para cães e gatos das marcas que o seu pet já conhece.", img: "https://images.pexels.com/photos/130764/pexels-photo-130764.jpeg", alt: "Pet brincando ao ar livre" },
-  { id: "medicamentos", nome: "Medicamentos", area: "clinica", destaque: true, desc: "Medicamentos e produtos de saúde animal com orientação da equipe.", img: "https://images.pexels.com/photos/6816857/pexels-photo-6816857.jpeg", alt: "Atendimento veterinário a um pet" },
-  { id: "acessorios", nome: "Acessórios", area: "loja", destaque: true, desc: "Brinquedos, caminhas, coleiras e tudo para o conforto do seu pet.", img: "https://images.pexels.com/photos/8434727/pexels-photo-8434727.jpeg", alt: "Pet brincando ao ar livre" },
-  { id: "banho-tosa", nome: "Banho e tosa", area: "estetica", desc: "Banho caprichado e tosa para cães e gatos.", img: "https://images.pexels.com/photos/6816837/pexels-photo-6816837.jpeg", alt: "Banho e tosa de um pet" },
-  { id: "antipulgas", nome: "Antipulgas e vermífugo", area: "clinica", desc: "Proteção contra pulgas, carrapatos e vermes o ano todo.", img: "https://images.pexels.com/photos/7468981/pexels-photo-7468981.jpeg", alt: "Atendimento veterinário a um pet" },
-  { id: "higiene", nome: "Higiene e cuidados", area: "estetica", desc: "Shampoos, escovas e produtos de higiene para o dia a dia.", img: "https://images.pexels.com/photos/16544122/pexels-photo-16544122.jpeg", alt: "Banho e tosa de um pet" },
-  { id: "gatos", nome: "Linha felina", area: "loja", desc: "Areia, ração e acessórios pensados para os gatos.", img: "https://images.pexels.com/photos/16235571/pexels-photo-16235571.jpeg", alt: "Gato olhando para a câmera" },
-  { id: "entrega", nome: "Pedido pelo WhatsApp", area: "entrega", desc: "Peça pelo WhatsApp e combine a retirada ou a entrega.", img: "https://images.pexels.com/photos/5745259/pexels-photo-5745259.jpeg", alt: "Pet brincando ao ar livre" },
-  { id: "atendimento", nome: "Atendimento no balcão", area: "clinica", desc: "Tire dúvidas e receba orientação para cuidar bem do seu pet.", img: "https://images.pexels.com/photos/7469235/pexels-photo-7469235.jpeg", alt: "Atendimento veterinário a um pet" }
+  { id: "racoes", nome: "Rações", area: "loja", destaque: true, desc: "Rações para cães e gatos das marcas que o seu pet já conhece.", img: "https://images.pexels.com/photos/31008979/pexels-photo-31008979.jpeg", alt: "Pet brincando ao ar livre" },
+  { id: "medicamentos", nome: "Medicamentos", area: "clinica", destaque: true, desc: "Medicamentos e produtos de saúde animal com orientação da equipe.", img: "https://images.pexels.com/photos/6235123/pexels-photo-6235123.jpeg", alt: "Atendimento veterinário a um pet" },
+  { id: "acessorios", nome: "Acessórios", area: "loja", destaque: true, desc: "Brinquedos, caminhas, coleiras e tudo para o conforto do seu pet.", img: "https://images.pexels.com/photos/12359221/pexels-photo-12359221.jpeg", alt: "Pet brincando ao ar livre" },
+  { id: "banho-tosa", nome: "Banho e tosa", area: "estetica", desc: "Banho caprichado e tosa para cães e gatos.", img: "https://images.pexels.com/photos/6131156/pexels-photo-6131156.jpeg", alt: "Banho e tosa de um pet" },
+  { id: "antipulgas", nome: "Antipulgas e vermífugo", area: "clinica", desc: "Proteção contra pulgas, carrapatos e vermes o ano todo.", img: "https://images.pexels.com/photos/6234627/pexels-photo-6234627.jpeg", alt: "Atendimento veterinário a um pet" },
+  { id: "higiene", nome: "Higiene e cuidados", area: "estetica", desc: "Shampoos, escovas e produtos de higiene para o dia a dia.", img: "https://images.pexels.com/photos/19145888/pexels-photo-19145888.jpeg", alt: "Banho e tosa de um pet" },
+  { id: "gatos", nome: "Linha felina", area: "loja", desc: "Areia, ração e acessórios pensados para os gatos.", img: "https://images.pexels.com/photos/32037094/pexels-photo-32037094.jpeg", alt: "Gato olhando para a câmera" },
+  { id: "entrega", nome: "Pedido pelo WhatsApp", area: "entrega", desc: "Peça pelo WhatsApp e combine a retirada ou a entrega.", img: "https://images.pexels.com/photos/9157304/pexels-photo-9157304.jpeg", alt: "Pet brincando ao ar livre" },
+  { id: "atendimento", nome: "Atendimento no balcão", area: "clinica", desc: "Tire dúvidas e receba orientação para cuidar bem do seu pet.", img: "https://images.pexels.com/photos/16945757/pexels-photo-16945757.jpeg", alt: "Atendimento veterinário a um pet" }
 ];
 const temWhats = Boolean(LOJA.whatsapp);
 const linkContato = (msg) => temWhats
