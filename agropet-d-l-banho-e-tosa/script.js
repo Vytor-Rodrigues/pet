@@ -7,15 +7,15 @@ const LOJA = {
 };
 const AREAS = {"estetica": "Estética", "gatos": "Gatos", "loja": "Loja", "agendamento": "Agendamento"};
 const SERVICOS = [
-  { id: "banho", nome: "Banho", area: "estetica", destaque: true, desc: "Banho caprichado, com produtos adequados para cada tipo de pelo.", img: "https://images.pexels.com/photos/19145881/pexels-photo-19145881.jpeg", alt: "Banho e tosa de um pet" },
-  { id: "tosa", nome: "Tosa", area: "estetica", destaque: true, desc: "Tosa na tesoura ou na máquina, do jeitinho que você pedir.", img: "https://images.pexels.com/photos/6131569/pexels-photo-6131569.jpeg", alt: "Banho e tosa de um pet" },
-  { id: "hidratacao", nome: "Hidratação de pelos", area: "estetica", destaque: true, desc: "Hidratação para deixar o pelo macio, brilhante e saudável.", img: "https://images.pexels.com/photos/6816860/pexels-photo-6816860.jpeg", alt: "Banho e tosa de um pet" },
-  { id: "unhas", nome: "Unhas e ouvidos", area: "estetica", desc: "Corte de unhas, limpeza de ouvidos e cuidados de higiene.", img: "https://images.pexels.com/photos/6816837/pexels-photo-6816837.jpeg", alt: "Banho e tosa de um pet" },
-  { id: "gatos", nome: "Estética felina", area: "gatos", desc: "Serviços exclusivos para gatos, com manejo calmo e cuidadoso.", img: "https://images.pexels.com/photos/13084918/pexels-photo-13084918.jpeg", alt: "Gato olhando para a câmera" },
-  { id: "primeiro-banho", nome: "Primeiro banho", area: "agendamento", desc: "Cuidado especial no primeiro banho do filhote, sem estresse.", img: "https://images.pexels.com/photos/4458433/pexels-photo-4458433.jpeg", alt: "Pet brincando ao ar livre" },
-  { id: "acessorios", nome: "Acessórios", area: "loja", desc: "Brinquedos, coleiras e acessórios para o seu pet.", img: "https://images.pexels.com/photos/5255587/pexels-photo-5255587.jpeg", alt: "Pet brincando ao ar livre" },
-  { id: "racoes", nome: "Rações e petiscos", area: "loja", desc: "Rações e petiscos para levar junto com o banho.", img: "https://images.pexels.com/photos/25372314/pexels-photo-25372314.jpeg", alt: "Pet brincando ao ar livre" },
-  { id: "agende", nome: "Agende pelo WhatsApp", area: "agendamento", desc: "Garanta o horário do seu pet chamando no WhatsApp.", img: "https://images.pexels.com/photos/25695963/pexels-photo-25695963.jpeg", alt: "Cachorro feliz ao ar livre" }
+  { id: "banho", nome: "Banho", area: "estetica", destaque: true, desc: "Banho caprichado, com produtos adequados para cada tipo de pelo.", img: "https://images.pexels.com/photos/7982798/pexels-photo-7982798.jpeg", alt: "Banho e tosa de um pet" },
+  { id: "tosa", nome: "Tosa", area: "estetica", destaque: true, desc: "Tosa na tesoura ou na máquina, do jeitinho que você pedir.", img: "https://images.pexels.com/photos/2013662/pexels-photo-2013662.jpeg", alt: "Banho e tosa de um pet" },
+  { id: "hidratacao", nome: "Hidratação de pelos", area: "estetica", destaque: true, desc: "Hidratação para deixar o pelo macio, brilhante e saudável.", img: "https://images.pexels.com/photos/8162662/pexels-photo-8162662.jpeg", alt: "Banho e tosa de um pet" },
+  { id: "unhas", nome: "Unhas e ouvidos", area: "estetica", desc: "Corte de unhas, limpeza de ouvidos e cuidados de higiene.", img: "https://images.pexels.com/photos/8473716/pexels-photo-8473716.jpeg", alt: "Banho e tosa de um pet" },
+  { id: "gatos", nome: "Estética felina", area: "gatos", desc: "Serviços exclusivos para gatos, com manejo calmo e cuidadoso.", img: "https://images.pexels.com/photos/33838367/pexels-photo-33838367.jpeg", alt: "Gato olhando para a câmera" },
+  { id: "primeiro-banho", nome: "Primeiro banho", area: "agendamento", desc: "Cuidado especial no primeiro banho do filhote, sem estresse.", img: "https://images.pexels.com/photos/7801145/pexels-photo-7801145.jpeg", alt: "Pet brincando ao ar livre" },
+  { id: "acessorios", nome: "Acessórios", area: "loja", desc: "Brinquedos, coleiras e acessórios para o seu pet.", img: "https://images.pexels.com/photos/8434727/pexels-photo-8434727.jpeg", alt: "Pet brincando ao ar livre" },
+  { id: "racoes", nome: "Rações e petiscos", area: "loja", desc: "Rações e petiscos para levar junto com o banho.", img: "https://images.pexels.com/photos/6493446/pexels-photo-6493446.jpeg", alt: "Pet brincando ao ar livre" },
+  { id: "agende", nome: "Agende pelo WhatsApp", area: "agendamento", desc: "Garanta o horário do seu pet chamando no WhatsApp.", img: "https://images.pexels.com/photos/130764/pexels-photo-130764.jpeg", alt: "Cachorro feliz ao ar livre" }
 ];
 const temWhats = Boolean(LOJA.whatsapp);
 const linkContato = (msg) => temWhats
