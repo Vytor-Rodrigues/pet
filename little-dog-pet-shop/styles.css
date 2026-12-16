@@ -8,8 +8,8 @@
   --nevoa: #FAF6EC;       /* fundo: branco esverdeado */
   --papel: #FFFFFF;       /* cards */
   --tinta: #23302E;       /* texto e faixa escura: verde quase preto */
-  --vitrine: #7B4FA6;     /* verde escuro, hover dos botões */
-  --roxo: #7B4FA6;        /* verde da logo: botões, etiquetas, menu (o nome da variável vem do modelo) */
+  --vitrine: #5A3780;     /* verde escuro, hover dos botões */
+  --roxo: #5A3780;        /* verde da logo: botões, etiquetas, menu (o nome da variável vem do modelo) */
   --ouro: #F59A23;        /* rosa da logo, nos destaques */
   --grafite: #5E6B66;     /* texto secundário */
   --linha: rgba(35, 48, 46, .12);
@@ -799,7 +799,7 @@ em { font-weight: 700; font-size: 1.3em; color: var(--ouro); line-height: .8; }
 .galeria figcaption { font-weight: 800; color: var(--ouro); }
 
 /* contato no verde da logo, com a patinha em marca d’água */
-.contato-card { background: linear-gradient(120deg, #7B4FA6 0%, #7B4FA6 55%, #F59A23 135%); }
+.contato-card { background: linear-gradient(120deg, #5A3780 0%, #5A3780 55%, #F59A23 135%); }
 .contato-card::after { opacity: .08; }
 .contato-info a:hover { color: #A5E6E1; }
 
@@ -818,7 +818,7 @@ em { font-weight: 700; font-size: 1.3em; color: var(--ouro); line-height: .8; }
 }
 
 /* nome da clínica no verde-água escuro da logo */
-.logo-bichos b { color: #7B4FA6; }
+.logo-bichos b { color: #5A3780; }
 .carteirinha header img { border-radius: 50%; }
 
 /* modelo: a logo é quadrada, sobre fundo branco */

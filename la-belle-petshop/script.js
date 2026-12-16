@@ -7,15 +7,15 @@ const LOJA = {
 };
 const AREAS = {"estetica": "Estética", "loja": "Loja", "clinica": "Saúde animal", "entrega": "Entrega"};
 const SERVICOS = [
-  { id: "banho-tosa", nome: "Banho e tosa", area: "estetica", destaque: true, desc: "Banho caprichado e tosa das mais variadas raças.", img: "https://images.pexels.com/photos/7516099/pexels-photo-7516099.jpeg", alt: "Banho e tosa de um pet" },
-  { id: "racoes", nome: "Rações", area: "loja", destaque: true, desc: "Linha completa de rações para cães e gatos.", img: "https://images.pexels.com/photos/25695963/pexels-photo-25695963.jpeg", alt: "Pet brincando ao ar livre" },
+  { id: "banho-tosa", nome: "Banho e tosa", area: "estetica", destaque: true, desc: "Banho caprichado e tosa das mais variadas raças.", img: "https://images.pexels.com/photos/6816866/pexels-photo-6816866.jpeg", alt: "Banho e tosa de um pet" },
+  { id: "racoes", nome: "Rações", area: "loja", destaque: true, desc: "Linha completa de rações para cães e gatos.", img: "https://images.pexels.com/photos/34065439/pexels-photo-34065439.jpeg", alt: "Pet brincando ao ar livre" },
   { id: "acessorios", nome: "Acessórios", area: "loja", destaque: true, desc: "Brinquedos, caminhas, coleiras e tudo para o conforto do seu pet.", img: "https://images.pexels.com/photos/4458433/pexels-photo-4458433.jpeg", alt: "Pet brincando ao ar livre" },
-  { id: "hidratacao", nome: "Hidratação de pelos", area: "estetica", desc: "Hidratação para deixar o pelo macio, brilhante e saudável.", img: "https://images.pexels.com/photos/6131566/pexels-photo-6131566.jpeg", alt: "Banho e tosa de um pet" },
-  { id: "gatos", nome: "Linha felina", area: "loja", desc: "Areia, ração e acessórios pensados para os gatos.", img: "https://images.pexels.com/photos/13084918/pexels-photo-13084918.jpeg", alt: "Gato olhando para a câmera" },
-  { id: "antipulgas", nome: "Antipulgas e vermífugo", area: "clinica", desc: "Proteção contra pulgas, carrapatos e vermes o ano todo.", img: "https://images.pexels.com/photos/7468979/pexels-photo-7468979.jpeg", alt: "Atendimento veterinário a um pet" },
-  { id: "medicamentos", nome: "Medicamentos", area: "clinica", desc: "Medicamentos e produtos de saúde animal.", img: "https://images.pexels.com/photos/7468981/pexels-photo-7468981.jpeg", alt: "Atendimento veterinário a um pet" },
-  { id: "unhas", nome: "Unhas e ouvidos", area: "estetica", desc: "Corte de unhas, limpeza de ouvidos e cuidados de higiene.", img: "https://images.pexels.com/photos/6816860/pexels-photo-6816860.jpeg", alt: "Banho e tosa de um pet" },
-  { id: "entrega", nome: "Pedido pelo WhatsApp", area: "entrega", desc: "Peça pelo WhatsApp e combine a retirada ou a entrega.", img: "https://images.pexels.com/photos/2253275/pexels-photo-2253275.jpeg", alt: "Cachorro feliz ao ar livre" }
+  { id: "hidratacao", nome: "Hidratação de pelos", area: "estetica", desc: "Hidratação para deixar o pelo macio, brilhante e saudável.", img: "https://images.pexels.com/photos/6816860/pexels-photo-6816860.jpeg", alt: "Banho e tosa de um pet" },
+  { id: "gatos", nome: "Linha felina", area: "loja", desc: "Areia, ração e acessórios pensados para os gatos.", img: "https://images.pexels.com/photos/16196768/pexels-photo-16196768.jpeg", alt: "Gato olhando para a câmera" },
+  { id: "antipulgas", nome: "Antipulgas e vermífugo", area: "clinica", desc: "Proteção contra pulgas, carrapatos e vermes o ano todo.", img: "https://images.pexels.com/photos/6234616/pexels-photo-6234616.jpeg", alt: "Atendimento veterinário a um pet" },
+  { id: "medicamentos", nome: "Medicamentos", area: "clinica", desc: "Medicamentos e produtos de saúde animal.", img: "https://images.pexels.com/photos/6234633/pexels-photo-6234633.jpeg", alt: "Atendimento veterinário a um pet" },
+  { id: "unhas", nome: "Unhas e ouvidos", area: "estetica", desc: "Corte de unhas, limpeza de ouvidos e cuidados de higiene.", img: "https://images.pexels.com/photos/6131566/pexels-photo-6131566.jpeg", alt: "Banho e tosa de um pet" },
+  { id: "entrega", nome: "Pedido pelo WhatsApp", area: "entrega", desc: "Peça pelo WhatsApp e combine a retirada ou a entrega.", img: "https://images.pexels.com/photos/5745259/pexels-photo-5745259.jpeg", alt: "Cachorro feliz ao ar livre" }
 ];
 const temWhats = Boolean(LOJA.whatsapp);
 const linkContato = (msg) => temWhats
